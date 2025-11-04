@@ -1,0 +1,6 @@
+[build]
+target = "riscv32gc-unknown-linux-gnu"
+
+[target.riscv32gc-unknown-linux-gnu]
+linker = "riscv32-unknown-linux-gnu-gcc"
+rustflags = ["-Ctarget-feature=+crt-static"]

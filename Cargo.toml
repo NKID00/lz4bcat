@@ -1,0 +1,15 @@
+[package]
+name = "lz4bcat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[profile.dev]
+opt-level = "s"
+
+[profile.release]
+strip = false
+opt-level = "z"
+codegen-units = 1
+lto = "fat"
